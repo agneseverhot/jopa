@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-header">
+                <button class="burger-menu" id="burgerMenu" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                    <svg class="theme-icon sun-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+                        <path d="M12 1V3M12 21V23M4.22 4.22L5.64 5.64M18.36 18.36L19.78 19.78M1 12H3M21 12H23M4.22 19.78L5.64 18.36M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <svg class="theme-icon moon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#testimonials">Отзывы</a></li>
+                <li><a href="#interests">Интересы</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <h1>Обо мне</h1>
+            <div class="about-content">
+                <div class="about-photo">
+                    <img src="https://via.placeholder.com/300x300" alt="Фото">
+                </div>
+                <div class="about-text">
+                    <p>Здесь будет информация о вас, ваших навыках и опыте. Расскажите о своем профессиональном пути, достижениях и увлечениях.</p>
+                    <p>Добавьте детали о вашем образовании, опыте работы и ключевых компетенциях, которые делают вас уникальным специалистом.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2>Навыки</h2>
+            <div class="skills-container">
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4.5 21L11.5 3L12.5 3L19.5 21H17.5L15.5 16H8.5L6.5 21H4.5ZM9.5 14H14.5L12 8.5L9.5 14Z" fill="#496F8A"/>
+                        </svg>
+                    </div>
+                    <h3>HTML</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 90%"></div>
+                    </div>
+                    <span class="skill-level">90%</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M5.5 3C4.67 3 4 3.67 4 4.5V19.5C4 20.33 4.67 21 5.5 21H18.5C19.33 21 20 20.33 20 19.5V4.5C20 3.67 19.33 3 18.5 3H5.5ZM6 5H18V19H6V5ZM8 7V9H16V7H8ZM8 11V13H16V11H8ZM8 15V17H13V15H8Z" fill="#496F8A"/>
+                        </svg>
+                    </div>
+                    <h3>CSS</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 85%"></div>
+                    </div>
+                    <span class="skill-level">85%</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 3H21V21H3V3ZM5 5V19H19V5H5ZM7 7H17V9H7V7ZM7 11H17V13H7V11ZM7 15H13V17H7V15Z" fill="#496F8A"/>
+                        </svg>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 80%"></div>
+                    </div>
+                    <span class="skill-level">80%</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9.585 3.045C9.195 2.655 8.585 2.655 8.195 3.045L3.045 8.195C2.655 8.585 2.655 9.195 3.045 9.585L8.195 14.735C8.585 15.125 9.195 15.125 9.585 14.735L14.735 9.585C15.125 9.195 15.125 8.585 14.735 8.195L9.585 3.045ZM11 5L13 7L11 9L9 7L11 5ZM5 11L7 13L9 11L7 9L5 11ZM11 15L13 17L15 15L13 13L11 15ZM15 9L17 11L19 9L17 7L15 9Z" fill="#496F8A"/>
+                        </svg>
+                    </div>
+                    <h3>Python</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 75%"></div>
+                    </div>
+                    <span class="skill-level">75%</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM13 17H11V15H13V17ZM13 13H11V7H13V13Z" fill="#496F8A"/>
+                        </svg>
+                    </div>
+                    <h3>Kotlin</h3>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 70%"></div>
+                    </div>
+                    <span class="skill-level">70%</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2>Проекты</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Проект 1</h3>
+                    <p>Описание проекта и используемых технологий. Краткое описание результатов и достижений.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Проект 2</h3>
+                    <p>Описание проекта и используемых технологий. Краткое описание результатов и достижений.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Проект 3</h3>
+                    <p>Описание проекта и используемых технологий. Краткое описание результатов и достижений.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="section">
+            <h2>Отзывы</h2>
+            <div class="testimonials-slider">
+                <div class="testimonials-container">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">"</div>
+                            <p class="testimonial-text">Работа с этим специалистом была настоящим удовольствием! Профессиональный подход, внимание к деталям и качественный результат превзошли все ожидания. Рекомендую!</p>
+                            <div class="testimonial-author">
+                                <img src="https://via.placeholder.com/60x60" alt="Аватар" class="author-avatar">
+                                <div class="author-info">
+                                    <h4>Анна Иванова</h4>
+                                    <p>Дизайнер, TechCorp</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">"</div>
+                            <p class="testimonial-text">Отличный профессионал! Быстро разобрался в задаче, предложил оптимальное решение и реализовал проект в срок. Коммуникация на высшем уровне.</p>
+                            <div class="testimonial-author">
+                                <img src="https://via.placeholder.com/60x60" alt="Аватар" class="author-avatar">
+                                <div class="author-info">
+                                    <h4>Дмитрий Петров</h4>
+                                    <p>CEO, StartupHub</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="quote-icon">"</div>
+                            <p class="testimonial-text">Прекрасная работа! Проект был выполнен с учетом всех требований и даже больше. Очень довольны результатом и обязательно обратимся снова.</p>
+                            <div class="testimonial-author">
+                                <img src="https://via.placeholder.com/60x60" alt="Аватар" class="author-avatar">
+                                <div class="author-info">
+                                    <h4>Мария Сидорова</h4>
+                                    <p>Менеджер проектов, WebStudio</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-btn prev-btn" aria-label="Предыдущий отзыв">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                    <div class="slider-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    <button class="slider-btn next-btn" aria-label="Следующий отзыв">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="interests" class="section">
+            <h2>Интересы</h2>
+            <div class="interests-container">
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C13.1 2 14 2.9 14 4C14 5.1 13.1 6 12 6C10.9 6 10 5.1 10 4C10 2.9 10.9 2 12 2ZM21 9V7L15 1H5C3.89 1 3 1.89 3 3V21C3 22.11 3.89 23 5 23H11V21H5V3H13V9H21ZM14 10V12H16C17.1 12 18 12.9 18 14V22C18 23.1 17.1 24 16 24H14C12.9 24 12 23.1 12 22V14C12 12.9 12.9 12 14 12H16V10H14Z" fill="#496F8A"/>
+                        </svg>
+                    </div>
+                    <h3>Спорт</h3>
+                </div>
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM19 19H5V5H19V19ZM7 7H17V9H7V7ZM7 11H17V13H7V11ZM7 15H14V17H7V15Z" fill="#496F8A"/>
+                        </svg>
+                    </div>
+                    <h3>Книги</h3>
+                </div>
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="#496F8A"/>
+                        </svg>
+                    </div>
+                    <h3>Путешествия</h3>
+                </div>
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 3V13.55C11.41 13.21 10.73 13 10 13C7.79 13 6 14.79 6 17C6 19.21 7.79 21 10 21C12.21 21 14 19.21 14 17V7H18V5H12V3Z" fill="#496F8A"/>
+                        </svg>
+                    </div>
+                    <h3>Музыка</h3>
+                </div>
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9.4 16.6L4.8 12L9.4 7.4L8 6L2 12L8 18L9.4 16.6ZM14.6 16.6L19.2 12L14.6 7.4L16 6L22 12L16 18L14.6 16.6Z" fill="#496F8A"/>
+                        </svg>
+                    </div>
+                    <h3>Программирование</h3>
+                </div>
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M21 19V5C21 3.9 20.1 3 19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19ZM8.5 13.5L11 16.51L14.5 12L19 18H5L8.5 13.5Z" fill="#496F8A"/>
+                        </svg>
+                    </div>
+                    <h3>Фотография</h3>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacts" class="section">
+            <h2>Контакты</h2>
+            <p>Свяжитесь со мной, заполнив форму ниже:</p>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Отправить</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Портфолио. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
